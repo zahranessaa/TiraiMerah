@@ -1,0 +1,42 @@
+[
+ {
+  "_id": 1,
+  "nama_pemain": "Aditya Nugraha",
+  "biografi": "Aktor teater lulusan institut seni, aktif sejak 2012."
+ },
+ {
+  "_id": 2,
+  "nama_pemain": "Bella Maharani",
+  "biografi": "Penyanyi dan aktris musikal peraih penghargaan teater daerah."
+ },
+ {
+  "_id": 3,
+  "nama_pemain": "Candra Wibowo",
+  "biografi": "Aktor panggung dengan latar belakang tari tradisional."
+ },
+ {
+  "_id": 4,
+  "nama_pemain": "Dinda Permata",
+  "biografi": "Vokalis sopran yang mengawali karier di paduan suara."
+ },
+ {
+  "_id": 5,
+  "nama_pemain": "Eka Saputri",
+  "biografi": "Aktris dan koreografer."
+ },
+ {
+  "_id": 6,
+  "nama_pemain": "Farid Hakim",
+  "biografi": "Aktor dan penyanyi bariton."
+ },
+ {
+  "_id": 7,
+  "nama_pemain": "Gita Anindya",
+  "biografi": "Aktris komedi panggung."
+ },
+ {
+  "_id": 8,
+  "nama_pemain": "Hendra Gunawan",
+  "biografi": "Aktor senior teater kota."
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "_id": 1,
+  "id_pelanggan": 3,
+  "id_musikal": 1,
+  "rating": 5,
+  "komentar": "Lagunya indah dan tata panggungnya megah.",
+  "tanggal_ulasan": {
+   "$date": "2026-11-16T10:00:00Z"
+  }
+ },
+ {
+  "_id": 2,
+  "id_pelanggan": 4,
+  "id_musikal": 1,
+  "rating": 4,
+  "komentar": "Akting pemainnya kuat, tetapi jeda antar babak terlalu lama.",
+  "tanggal_ulasan": {
+   "$date": "2026-11-16T12:30:00Z"
+  }
+ },
+ {
+  "_id": 3,
+  "id_pelanggan": 1,
+  "id_musikal": 2,
+  "rating": 5,
+  "komentar": "Cocok ditonton bersama keluarga.",
+  "tanggal_ulasan": {
+   "$date": "2026-11-23T09:15:00Z"
+  }
+ }
+]

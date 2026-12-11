@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block judul %}Galat {{ e.code }} - Loket Musikal{% endblock %}
+{% block isi %}
+<div class="wadah"><div class="formulir" style="max-width:34rem">
+  <h1>{{ 'Halaman tidak ditemukan' if e.code == 404 else 'Tidak bisa dilanjutkan' }}</h1>
+  <p>{{ e.description if e.code != 404 else 'Alamat yang kamu buka tidak ada atau bukan milikmu.' }}</p>
+  <a class="tombol" href="{{ url_for('index') }}">Kembali ke jadwal</a>
+</div></div>
+{% endblock %}

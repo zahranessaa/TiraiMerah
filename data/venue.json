@@ -1,0 +1,776 @@
+[
+ {
+  "_id": 1,
+  "nama_venue": "Teater Nusantara",
+  "alamat": "Jl. Basuki Rahmat 12, Surabaya",
+  "kapasitas": 50,
+  "kursi": [
+   {
+    "baris": "A",
+    "nomor": 1,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 2,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 3,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 4,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 5,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 6,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 7,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 8,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 9,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 10,
+    "zona": "VIP"
+   },
+   {
+    "baris": "B",
+    "nomor": 1,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 2,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 3,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 4,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 5,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 6,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 7,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 8,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 9,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 10,
+    "zona": "Premium"
+   },
+   {
+    "baris": "C",
+    "nomor": 1,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 2,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 3,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 4,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 5,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 6,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 7,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 8,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 9,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 10,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 1,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 2,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 3,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 4,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 5,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 6,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 7,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 8,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 9,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 10,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "E",
+    "nomor": 1,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 2,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 3,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 4,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 5,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 6,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 7,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 8,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 9,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 10,
+    "zona": "Balkon"
+   }
+  ]
+ },
+ {
+  "_id": 2,
+  "nama_venue": "Balai Budaya Cahaya",
+  "alamat": "Jl. Pemuda 88, Surabaya",
+  "kapasitas": 50,
+  "kursi": [
+   {
+    "baris": "A",
+    "nomor": 1,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 2,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 3,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 4,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 5,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 6,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 7,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 8,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 9,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 10,
+    "zona": "VIP"
+   },
+   {
+    "baris": "B",
+    "nomor": 1,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 2,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 3,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 4,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 5,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 6,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 7,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 8,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 9,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 10,
+    "zona": "Premium"
+   },
+   {
+    "baris": "C",
+    "nomor": 1,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 2,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 3,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 4,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 5,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 6,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 7,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 8,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 9,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 10,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 1,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 2,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 3,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 4,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 5,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 6,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 7,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 8,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 9,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 10,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "E",
+    "nomor": 1,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 2,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 3,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 4,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 5,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 6,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 7,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 8,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 9,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 10,
+    "zona": "Balkon"
+   }
+  ]
+ },
+ {
+  "_id": 3,
+  "nama_venue": "Graha Panggung Utama",
+  "alamat": "Jl. Raya Darmo 101, Surabaya",
+  "kapasitas": 50,
+  "kursi": [
+   {
+    "baris": "A",
+    "nomor": 1,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 2,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 3,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 4,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 5,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 6,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 7,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 8,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 9,
+    "zona": "VIP"
+   },
+   {
+    "baris": "A",
+    "nomor": 10,
+    "zona": "VIP"
+   },
+   {
+    "baris": "B",
+    "nomor": 1,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 2,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 3,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 4,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 5,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 6,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 7,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 8,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 9,
+    "zona": "Premium"
+   },
+   {
+    "baris": "B",
+    "nomor": 10,
+    "zona": "Premium"
+   },
+   {
+    "baris": "C",
+    "nomor": 1,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 2,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 3,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 4,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 5,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 6,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 7,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 8,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 9,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "C",
+    "nomor": 10,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 1,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 2,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 3,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 4,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 5,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 6,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 7,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 8,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 9,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "D",
+    "nomor": 10,
+    "zona": "Reguler"
+   },
+   {
+    "baris": "E",
+    "nomor": 1,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 2,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 3,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 4,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 5,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 6,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 7,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 8,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 9,
+    "zona": "Balkon"
+   },
+   {
+    "baris": "E",
+    "nomor": 10,
+    "zona": "Balkon"
+   }
+  ]
+ }
+]

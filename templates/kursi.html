@@ -1,0 +1,88 @@
+{% extends 'base.html' %}
+{% block judul %}Pilih kursi, {{ pj.musikal.judul }} - Loket Musikal{% endblock %}
+{% block isi %}
+{% set bisa_pesan = user and peran == 'pelanggan' and not sudah_lewat %}
+<div class="wadah">
+  <div class="judul-halaman">
+    <h1>{{ pj.musikal.judul }}</h1>
+    <p class="lembut" style="margin-top:.6rem;font-size:1.1rem">{{ pj.tanggal_tayang|hari_penuh }}, {{ pj.tanggal_tayang|tgl }} pukul {{ pj.jam_mulai }} di {{ pj.venue.nama_venue }}.
+      {% if sudah_lewat %}Pertunjukan ini sudah tayang.{% endif %}</p>
+  </div>
+  <form method="post" action="{{ url_for('pesan', id_pertunjukan=pj._id) }}" id="form-pesan" class="kursi-tata">
+    <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+    <div>
+      <div class="peta">
+        <div class="panggung" aria-hidden="true">Panggung</div>
+        {% for nama_baris, daftar in baris.items() %}
+        <div class="baris" role="group" aria-label="Baris {{ nama_baris }}">
+          <span class="huruf" aria-hidden="true">{{ nama_baris }}</span>
+          {% for k in daftar %}
+            {% if loop.index0 == (daftar|length) // 2 %}<span class="lorong" aria-hidden="true"></span>{% endif %}
+            <label class="kursi z-{{ k.zona|lower }}">
+              <input type="checkbox" name="kursi" value="{{ k.kursi }}" data-zona="{{ k.zona }}"
+                     {% if k.status == 'terisi' or sudah_lewat %}disabled{% endif %}>
+              <span class="bangku">{{ k.kursi[1:] }}</span>
+              <span class="sr">Kursi {{ k.kursi }}, zona {{ k.zona }}, {{ 'sudah terisi' if k.status == 'terisi' else 'kosong' }}</span>
+            </label>
+          {% endfor %}
+          <span class="huruf" aria-hidden="true">{{ nama_baris }}</span>
+        </div>
+        {% endfor %}
+        <div class="legenda">
+          {% for nama, kat in kategori.items() %}
+            <span class="z-{{ nama|lower }}"><i class="kotak"></i>{{ nama }}, {{ kat.harga|rupiah }} <span class="lembut">(sisa {{ kat.sisa }})</span></span>
+          {% endfor %}
+          <span><i class="kotak terisi"></i>Terisi</span>
+          <span><i class="kotak pilih"></i>Pilihanmu</span>
+        </div>
+      </div>
+
+      {% if menu and not sudah_lewat %}
+      <section class="panel makanan">
+        <h3 style="margin-bottom:.4rem">Tambah makanan dan minuman</h3>
+        <p class="lembut" style="margin-bottom:.6rem">Diantar ke kursimu saat jeda babak. Boleh dikosongkan.</p>
+        {% for m in menu %}
+        <div class="menu-baris">
+          <div><div class="nm">{{ m.nama_menu }}</div><div class="jn">{{ m.jenis }}, {{ m.harga|rupiah }}, stok {{ m.stok }}</div></div>
+          <div class="stepper">
+            <button type="button" data-menu="{{ m._id }}" data-delta="-1" aria-label="Kurangi {{ m.nama_menu }}">&minus;</button>
+            <input type="number" name="qty_{{ m._id }}" id="qty_{{ m._id }}" value="0" min="0" max="{{ [m.stok, 10]|min }}" aria-label="Jumlah {{ m.nama_menu }}">
+            <button type="button" data-menu="{{ m._id }}" data-delta="1" aria-label="Tambah {{ m.nama_menu }}">+</button>
+          </div>
+        </div>
+        {% endfor %}
+      </section>
+      {% endif %}
+    </div>
+
+    <aside class="panel ringkasan" aria-live="polite">
+      <h2>Pesananmu</h2>
+      <ul class="chip-kursi" id="daftar-kursi"><li class="lembut" style="background:none;padding:0;font-weight:400">Belum ada kursi dipilih.</li></ul>
+      <dl class="rincian">
+        <dt>Tiket (<span id="jml-kursi">0</span>)</dt><dd id="t-tiket">Rp0</dd>
+        <dt>Makanan dan minuman</dt><dd id="t-makanan">Rp0</dd>
+        <dt>Subtotal</dt><dd id="t-subtotal">Rp0</dd>
+        {% if bisa_pesan %}<dt>Diskon {{ user.level.nama_level }} ({{ user.level.persen_diskon }}%)</dt><dd id="t-diskon">-Rp0</dd>{% endif %}
+        <dt class="jumlah">Total</dt><dd class="jumlah" id="t-total">Rp0</dd>
+      </dl>
+      {% if bisa_pesan %}
+        <div class="metode" role="radiogroup" aria-label="Metode pembayaran">
+          <label><input type="radio" name="metode" value="QRIS" checked> QRIS</label>
+          <label><input type="radio" name="metode" value="Transfer Bank"> Transfer bank</label>
+        </div>
+        <button class="tombol utama" style="width:100%" id="tombol-pesan" disabled>Buat pesanan</button>
+        <p class="catatan">Maksimal {{ konfig.maks }} kursi per pesanan. Kursi ditahan setelah pesanan dibuat, lalu aktif setelah dibayar.</p>
+      {% elif sudah_lewat %}
+        <p class="catatan">Pertunjukan sudah lewat sehingga tiket tidak dijual lagi.</p>
+      {% elif peran == 'admin' %}
+        <p class="catatan">Akun admin tidak dapat memesan tiket. Masuk dengan akun pelanggan.</p>
+      {% else %}
+        <a class="tombol utama" style="width:100%" href="{{ url_for('login', next=request.path) }}">Masuk untuk memesan</a>
+        <p class="catatan">Belum punya akun? <a href="{{ url_for('daftar') }}">Daftar gratis</a>. Member setia mendapat diskon hingga 15%.</p>
+      {% endif %}
+    </aside>
+  </form>
+</div>
+<script type="application/json" id="konfig">{{ konfig|tojson }}</script>
+{% endblock %}
+{% block skrip %}<script src="{{ url_for('static', filename='js/kursi.js') }}"></script>{% endblock %}

@@ -1,0 +1,26 @@
+[
+ {
+  "_id": 1,
+  "nama_level": "Basic",
+  "min_poin": 0,
+  "persen_diskon": 0
+ },
+ {
+  "_id": 2,
+  "nama_level": "Silver",
+  "min_poin": 100,
+  "persen_diskon": 5
+ },
+ {
+  "_id": 3,
+  "nama_level": "Gold",
+  "min_poin": 300,
+  "persen_diskon": 10
+ },
+ {
+  "_id": 4,
+  "nama_level": "Platinum",
+  "min_poin": 600,
+  "persen_diskon": 15
+ }
+]

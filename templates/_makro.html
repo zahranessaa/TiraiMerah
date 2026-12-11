@@ -1,0 +1,25 @@
+{% macro stub(j, sekarang) %}
+<li class="stub {{ 'lewat' if j.tanggal_tayang < sekarang }}">
+  <div class="tanggal">
+    <span class="hr">{{ j.tanggal_tayang|hari }}</span>
+    <span class="tg">{{ j.tanggal_tayang.day }}</span>
+    <span class="bl">{{ j.tanggal_tayang|bulan }} {{ j.tanggal_tayang.year }}</span>
+  </div>
+  <div class="isi">
+    <h3><a href="{{ url_for('musikal', id_musikal=j.id_musikal) }}">{{ j.judul }}</a></h3>
+    <p class="info">{{ j.genre|join(', ') }}. Pukul {{ j.jam_mulai }}, {{ j.durasi }} menit, di {{ j.nama_venue }}.</p>
+    <p class="info">
+      {% if j.rating %}<span class="bintang">&#9733; {{ j.rating|desimal }}</span> dari {{ j.jumlah_ulasan }} ulasan{% else %}Belum ada ulasan{% endif %}
+    </p>
+  </div>
+  <div class="kanan">
+    <span class="harga">Mulai {{ j.harga_mulai|rupiah }}</span>
+    {% if j.tanggal_tayang < sekarang %}
+      <span class="sisa">Sudah tayang</span>
+    {% else %}
+      <span class="sisa {{ 'tipis' if j.sisa <= 10 }}">{% if j.sisa == 0 %}Habis terjual{% else %}Sisa {{ j.sisa }} kursi{% endif %}</span>
+      <a class="tombol {{ 'garis' if j.sisa == 0 }} kecil" href="{{ url_for('kursi', id_pertunjukan=j._id) }}">{{ 'Lihat denah' if j.sisa == 0 else 'Pilih kursi' }}</a>
+    {% endif %}
+  </div>
+</li>
+{% endmacro %}

@@ -1,0 +1,18 @@
+[
+ {
+  "_id": "transaksi",
+  "seq": 12
+ },
+ {
+  "_id": "tiket",
+  "seq": 25
+ },
+ {
+  "_id": "ulasan",
+  "seq": 3
+ },
+ {
+  "_id": "pelanggan",
+  "seq": 6
+ }
+]

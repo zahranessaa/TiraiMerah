@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block judul %}Daftar - Loket Musikal{% endblock %}
+{% block isi %}
+<div class="wadah"><div class="formulir">
+  <h1>Buat akun</h1>
+  <form method="post">
+    <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+    <label class="isian">Nama lengkap<input type="text" name="nama" required autocomplete="name"></label>
+    <label class="isian">Email<input type="email" name="email" required autocomplete="email"></label>
+    <label class="isian">Kata sandi (minimal 6 karakter)<input type="password" name="password" required minlength="6" autocomplete="new-password"></label>
+    <label class="isian">Nomor telepon (opsional)<input type="tel" name="no_telepon" autocomplete="tel"></label>
+    <label class="isian">Kota (opsional)<input type="text" name="kota" autocomplete="address-level2"></label>
+    <button class="tombol utama" style="width:100%">Daftar</button>
+  </form>
+  <p style="margin-top:1rem">Sudah punya akun? <a href="{{ url_for('login') }}">Masuk</a></p>
+</div></div>
+{% endblock %}

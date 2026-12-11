@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% from '_makro.html' import stub %}
+{% block isi %}
+{% if sorotan %}
+<section class="hero">
+  <div class="wadah">
+    <div class="sobekan" aria-hidden="true">
+      <div class="tgl">{{ sorotan.tanggal_tayang.day }}</div>
+      <div class="bln">{{ sorotan.tanggal_tayang|bulan }} {{ sorotan.tanggal_tayang.year }}</div>
+      <div class="jam">{{ sorotan.jam_mulai }}</div>
+    </div>
+    <div>
+      <h1>{{ sorotan.judul }}</h1>
+      <p class="meta">{{ sorotan.genre|join(', ') }}. Tayang {{ sorotan.tanggal_tayang|hari_penuh }}, {{ sorotan.tanggal_tayang|tgl }} pukul {{ sorotan.jam_mulai }} di {{ sorotan.nama_venue }}. Tiket mulai {{ sorotan.harga_mulai|rupiah }}.</p>
+      <div class="aksi">
+        <a class="tombol utama" href="{{ url_for('kursi', id_pertunjukan=sorotan._id) }}">Pilih kursi</a>
+        <a class="tombol garis" href="{{ url_for('musikal', id_musikal=sorotan.id_musikal) }}">Baca sinopsis</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<div class="bohlam" aria-hidden="true"></div>
+{% else %}
+<section class="hero kosong"><div class="wadah"><div><h1>Belum ada pertunjukan mendatang</h1><p class="meta">Jadwal baru akan muncul di sini. Kamu masih bisa melihat pertunjukan yang sudah tayang.</p></div></div></section>
+{% endif %}
+
+<section class="bagian">
+  <div class="wadah">
+    <div class="bagian-kepala">
+      <h2>Jadwal pertunjukan</h2>
+      <nav class="saring" aria-label="Saring berdasarkan genre">
+        <a href="{{ url_for('index', semua='1' if semua else None) }}" {% if not genre_aktif %}aria-current="true"{% endif %}>Semua genre</a>
+        {% for g in daftar_genre %}
+          <a href="{{ url_for('index', genre=g, semua='1' if semua else None) }}" {% if genre_aktif == g %}aria-current="true"{% endif %}>{{ g }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+    {% if jadwal %}
+      <ul class="baris-jadwal">{% for j in jadwal %}{{ stub(j, sekarang) }}{% endfor %}</ul>
+    {% else %}
+      <p class="kosong-info">Tidak ada pertunjukan{% if genre_aktif %} bergenre {{ genre_aktif }}{% endif %} yang cocok.</p>
+    {% endif %}
+    <p class="catatan" style="margin-top:1.2rem">
+      {% if semua %}<a href="{{ url_for('index', genre=genre_aktif) }}">Sembunyikan yang sudah tayang</a>
+      {% else %}<a href="{{ url_for('index', genre=genre_aktif, semua='1') }}">Tampilkan juga yang sudah tayang</a>{% endif %}
+    </p>
+  </div>
+</section>
+{% endblock %}

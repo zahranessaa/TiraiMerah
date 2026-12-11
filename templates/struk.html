@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% block judul %}Pesanan #{{ t._id }} - Loket Musikal{% endblock %}
+{% block isi %}
+<div class="wadah">
+<article class="struk">
+  <div class="atas">
+    <h1>{{ m.judul if m else 'Pesanan' }}</h1>
+    {% if pj %}<p style="margin:.4rem 0 0;opacity:.9">{{ pj.tanggal_tayang|hari_penuh }}, {{ pj.tanggal_tayang|tgl }} pukul {{ pj.jam_mulai }} di {{ v.nama_venue }}</p>{% endif %}
+  </div>
+  <div class="badan">
+    <p>Pesanan nomor {{ t._id }}, dibuat {{ t.tanggal_transaksi|tgl }}. Status pembayaran
+      <span class="status {{ t.pembayaran.status_bayar|lower }}">{{ t.pembayaran.status_bayar }}</span> lewat {{ t.pembayaran.metode_bayar }}.</p>
+
+    <h3 style="margin:1.4rem 0 .7rem">Tiket</h3>
+    <ul class="tiket-daftar">
+      {% for k in tiket %}
+      <li class="tiket-baris">
+        <span class="ks">{{ k.kursi or '-' }}</span>
+        <span><strong>{{ k.nama_kategori }}</strong><br><span class="kd">{{ k.kode_tiket }}</span></span>
+        <span><span class="status {{ k.status_tiket }}">{{ k.status_tiket|capitalize }}</span><br><span class="harga">{{ k.harga_tiket|rupiah }}</span></span>
+      </li>
+      {% endfor %}
+    </ul>
+
+    {% if t.makanan %}
+    <h3 style="margin-bottom:.5rem">Makanan dan minuman</h3>
+    <table class="tabel" style="margin-bottom:1.4rem">
+      <thead><tr><th>Menu</th><th class="angka">Jumlah</th><th class="angka">Subtotal</th></tr></thead>
+      <tbody>{% for mk in t.makanan %}<tr><td>{{ mk.nama_menu }}</td><td class="angka">{{ mk.jumlah }}</td><td class="angka">{{ mk.subtotal|rupiah }}</td></tr>{% endfor %}</tbody>
+    </table>
+    {% endif %}
+
+    <dl class="rincian">
+      <dt>Subtotal</dt><dd>{{ t.subtotal|rupiah }}</dd>
+      <dt>Diskon member</dt><dd>-{{ t.potongan_diskon|rupiah }}</dd>
+      <dt class="jumlah">Total bayar</dt><dd class="jumlah">{{ t.total_bayar|rupiah }}</dd>
+    </dl>
+
+    {% if t.pembayaran.status_bayar == 'Pending' %}
+      <form method="post" action="{{ url_for('bayar', id_transaksi=t._id) }}">
+        <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+        <button class="tombol utama">Bayar sekarang</button>
+        <p class="catatan">Ini simulasi: menekan tombol dianggap pembayaran {{ t.pembayaran.metode_bayar }} berhasil.</p>
+      </form>
+    {% else %}
+      <a class="tombol" href="{{ url_for('tiket_saya') }}">Lihat semua tiketku</a>
+    {% endif %}
+  </div>
+</article>
+</div>
+{% endblock %}

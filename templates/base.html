@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block judul %}TiraiMerah{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head>
+<body>
+  <header class="kepala">
+    <div class="wadah">
+      <a class="merek" href="{{ url_for('index') }}"><i aria-hidden="true"></i>TiraiMerah</a>
+      <nav class="menu" aria-label="Menu utama">
+        <a href="{{ url_for('index') }}" {% if request.endpoint in ('index', 'musikal', 'kursi') %}aria-current="page"{% endif %}>Jadwal</a>
+        {% if peran == 'pelanggan' %}<a href="{{ url_for('tiket_saya') }}" {% if request.endpoint in ('tiket_saya', 'struk') %}aria-current="page"{% endif %}>Tiket saya</a>{% endif %}
+      </nav>
+      <div class="akun">
+        {% if user %}
+          <span>{{ user.nama_pelanggan or user.nama_admin }}</span>
+          {% if peran == 'pelanggan' %}<span class="lencana">{{ user.level.nama_level }}, {{ user.poin }} poin</span>{% else %}<span class="lencana">Admin</span>{% endif %}
+          <form method="post" action="{{ url_for('keluar') }}"><input type="hidden" name="_csrf" value="{{ csrf_token() }}"><button class="tautan-tombol">Keluar</button></form>
+        {% else %}
+          <a href="{{ url_for('login') }}">Masuk</a>
+          <a class="tombol utama kecil" href="{{ url_for('daftar') }}">Daftar</a>
+        {% endif %}
+      </div>
+    </div>
+  </header>
+  <div class="bohlam" aria-hidden="true"></div>
+  {% for kategori, isi in get_flashed_messages(with_categories=true) %}
+    <div class="pesan {{ kategori }}" role="status"><div class="wadah">{{ isi }}</div></div>
+  {% endfor %}
+  <main>{% block isi %}{% endblock %}</main>
+  <footer class="kaki">
+    <div class="wadah">Dibalik tirai ini, sebuah cerita dimulai
+<p>z</p>
+    </div>
+    
+  </footer>
+  
+  {% block skrip %}{% endblock %}
+</body>
+</html>

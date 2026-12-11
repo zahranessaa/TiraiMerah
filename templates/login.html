@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block judul %}Masuk - Loket Musikal{% endblock %}
+{% block isi %}
+<div class="wadah"><div class="formulir">
+  <h1>Masuk</h1>
+  <form method="post">
+    <input type="hidden" name="_csrf" value="{{ csrf_token() }}"><input type="hidden" name="next" value="{{ next }}">
+    <label class="isian">Email<input type="email" name="email" required autofocus autocomplete="email"></label>
+    <label class="isian">Kata sandi<input type="password" name="password" required autocomplete="current-password"></label>
+    <button class="tombol utama" style="width:100%">Masuk</button>
+  </form>
+  <p style="margin-top:1rem">Belum punya akun? <a href="{{ url_for('daftar') }}">Daftar</a></p>
+  <div class="demo">Akun demo, kata sandi <code>musikal123</code>:<br>
+    pelanggan Gold <code>andi@mail.com</code>, pelanggan Basic <code>dewi@mail.com</code>, admin <code>rina@loketmusikal.id</code></div>
+</div></div>
+{% endblock %}

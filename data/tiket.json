@@ -1,0 +1,293 @@
+[
+ {
+  "_id": 1,
+  "id_transaksi": 1,
+  "id_pertunjukan": 1,
+  "nama_kategori": "VIP",
+  "kursi": "A1",
+  "kode_tiket": "MSK-000001",
+  "harga_tiket": 500000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 2,
+  "id_transaksi": 1,
+  "id_pertunjukan": 1,
+  "nama_kategori": "VIP",
+  "kursi": "A2",
+  "kode_tiket": "MSK-000002",
+  "harga_tiket": 500000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 3,
+  "id_transaksi": 1,
+  "id_pertunjukan": 1,
+  "nama_kategori": "Reguler",
+  "kursi": "C1",
+  "kode_tiket": "MSK-000003",
+  "harga_tiket": 250000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 4,
+  "id_transaksi": 2,
+  "id_pertunjukan": 3,
+  "nama_kategori": "Balkon",
+  "kursi": "E1",
+  "kode_tiket": "MSK-000004",
+  "harga_tiket": 150000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 5,
+  "id_transaksi": 3,
+  "id_pertunjukan": 1,
+  "nama_kategori": "VIP",
+  "kursi": "A3",
+  "kode_tiket": "MSK-000005",
+  "harga_tiket": 500000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 6,
+  "id_transaksi": 3,
+  "id_pertunjukan": 1,
+  "nama_kategori": "Premium",
+  "kursi": "B1",
+  "kode_tiket": "MSK-000006",
+  "harga_tiket": 350000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 7,
+  "id_transaksi": 3,
+  "id_pertunjukan": 1,
+  "nama_kategori": "Premium",
+  "kursi": "B2",
+  "kode_tiket": "MSK-000007",
+  "harga_tiket": 350000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 8,
+  "id_transaksi": 4,
+  "id_pertunjukan": 2,
+  "nama_kategori": "Reguler",
+  "kursi": "C1",
+  "kode_tiket": "MSK-000008",
+  "harga_tiket": 250000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 9,
+  "id_transaksi": 4,
+  "id_pertunjukan": 2,
+  "nama_kategori": "Reguler",
+  "kursi": "C2",
+  "kode_tiket": "MSK-000009",
+  "harga_tiket": 250000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 10,
+  "id_transaksi": 4,
+  "id_pertunjukan": 2,
+  "nama_kategori": "Reguler",
+  "kursi": "C3",
+  "kode_tiket": "MSK-000010",
+  "harga_tiket": 250000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 11,
+  "id_transaksi": 5,
+  "id_pertunjukan": 4,
+  "nama_kategori": "VIP",
+  "kursi": "A1",
+  "kode_tiket": "MSK-000011",
+  "harga_tiket": 400000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 12,
+  "id_transaksi": 5,
+  "id_pertunjukan": 4,
+  "nama_kategori": "VIP",
+  "kursi": "A2",
+  "kode_tiket": "MSK-000012",
+  "harga_tiket": 400000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 13,
+  "id_transaksi": 6,
+  "id_pertunjukan": 5,
+  "nama_kategori": "Balkon",
+  "kursi": "E1",
+  "kode_tiket": "MSK-000013",
+  "harga_tiket": 175000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 14,
+  "id_transaksi": 6,
+  "id_pertunjukan": 5,
+  "nama_kategori": "Balkon",
+  "kursi": "E2",
+  "kode_tiket": "MSK-000014",
+  "harga_tiket": 175000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 15,
+  "id_transaksi": 7,
+  "id_pertunjukan": 1,
+  "nama_kategori": "Premium",
+  "kursi": "B3",
+  "kode_tiket": "MSK-000015",
+  "harga_tiket": 350000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 16,
+  "id_transaksi": 7,
+  "id_pertunjukan": 1,
+  "nama_kategori": "Premium",
+  "kursi": "B4",
+  "kode_tiket": "MSK-000016",
+  "harga_tiket": 350000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 17,
+  "id_transaksi": 8,
+  "id_pertunjukan": 2,
+  "nama_kategori": "Reguler",
+  "kursi": "C4",
+  "kode_tiket": "MSK-000017",
+  "harga_tiket": 250000,
+  "status_tiket": "aktif",
+  "waktu_checkin": null
+ },
+ {
+  "_id": 18,
+  "id_transaksi": 9,
+  "id_pertunjukan": 6,
+  "nama_kategori": "VIP",
+  "kursi": "A5",
+  "kode_tiket": "MSK-000018",
+  "harga_tiket": 500000,
+  "status_tiket": "terpakai",
+  "waktu_checkin": {
+   "$date": "2026-11-15T18:30:00Z"
+  }
+ },
+ {
+  "_id": 19,
+  "id_transaksi": 9,
+  "id_pertunjukan": 6,
+  "nama_kategori": "Reguler",
+  "kursi": "C5",
+  "kode_tiket": "MSK-000019",
+  "harga_tiket": 250000,
+  "status_tiket": "terpakai",
+  "waktu_checkin": {
+   "$date": "2026-11-15T18:30:00Z"
+  }
+ },
+ {
+  "_id": 20,
+  "id_transaksi": 9,
+  "id_pertunjukan": 6,
+  "nama_kategori": "Reguler",
+  "kursi": "C6",
+  "kode_tiket": "MSK-000020",
+  "harga_tiket": 250000,
+  "status_tiket": "terpakai",
+  "waktu_checkin": {
+   "$date": "2026-11-15T18:30:00Z"
+  }
+ },
+ {
+  "_id": 21,
+  "id_transaksi": 10,
+  "id_pertunjukan": 6,
+  "nama_kategori": "Premium",
+  "kursi": "B5",
+  "kode_tiket": "MSK-000021",
+  "harga_tiket": 350000,
+  "status_tiket": "terpakai",
+  "waktu_checkin": {
+   "$date": "2026-11-15T18:30:00Z"
+  }
+ },
+ {
+  "_id": 22,
+  "id_transaksi": 10,
+  "id_pertunjukan": 6,
+  "nama_kategori": "Premium",
+  "kursi": "B6",
+  "kode_tiket": "MSK-000022",
+  "harga_tiket": 350000,
+  "status_tiket": "terpakai",
+  "waktu_checkin": {
+   "$date": "2026-11-15T18:30:00Z"
+  }
+ },
+ {
+  "_id": 23,
+  "id_transaksi": 11,
+  "id_pertunjukan": 7,
+  "nama_kategori": "Premium",
+  "kursi": "B1",
+  "kode_tiket": "MSK-000023",
+  "harga_tiket": 350000,
+  "status_tiket": "terpakai",
+  "waktu_checkin": {
+   "$date": "2026-11-22T18:30:00Z"
+  }
+ },
+ {
+  "_id": 24,
+  "id_transaksi": 11,
+  "id_pertunjukan": 7,
+  "nama_kategori": "Premium",
+  "kursi": "B2",
+  "kode_tiket": "MSK-000024",
+  "harga_tiket": 350000,
+  "status_tiket": "terpakai",
+  "waktu_checkin": {
+   "$date": "2026-11-22T18:30:00Z"
+  }
+ },
+ {
+  "_id": 25,
+  "id_transaksi": 12,
+  "id_pertunjukan": 7,
+  "nama_kategori": "Reguler",
+  "kursi": "C1",
+  "kode_tiket": "MSK-000025",
+  "harga_tiket": 250000,
+  "status_tiket": "terpakai",
+  "waktu_checkin": {
+   "$date": "2026-11-22T18:30:00Z"
+  }
+ }
+]

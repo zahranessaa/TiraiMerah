@@ -1,0 +1,226 @@
+[
+ {
+  "_id": 1,
+  "id_musikal": 1,
+  "id_venue": 1,
+  "id_admin": 1,
+  "tanggal_tayang": {
+   "$date": "2026-12-20T00:00:00Z"
+  },
+  "jam_mulai": "19:00",
+  "kategori": [
+   {
+    "nama_kategori": "VIP",
+    "harga": 500000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Premium",
+    "harga": 350000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Reguler",
+    "harga": 250000,
+    "kuota": 20
+   },
+   {
+    "nama_kategori": "Balkon",
+    "harga": 150000,
+    "kuota": 10
+   }
+  ]
+ },
+ {
+  "_id": 2,
+  "id_musikal": 1,
+  "id_venue": 1,
+  "id_admin": 1,
+  "tanggal_tayang": {
+   "$date": "2026-12-21T00:00:00Z"
+  },
+  "jam_mulai": "14:00",
+  "kategori": [
+   {
+    "nama_kategori": "VIP",
+    "harga": 500000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Premium",
+    "harga": 350000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Reguler",
+    "harga": 250000,
+    "kuota": 20
+   },
+   {
+    "nama_kategori": "Balkon",
+    "harga": 150000,
+    "kuota": 10
+   }
+  ]
+ },
+ {
+  "_id": 3,
+  "id_musikal": 2,
+  "id_venue": 2,
+  "id_admin": 2,
+  "tanggal_tayang": {
+   "$date": "2026-12-22T00:00:00Z"
+  },
+  "jam_mulai": "19:30",
+  "kategori": [
+   {
+    "nama_kategori": "VIP",
+    "harga": 500000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Premium",
+    "harga": 350000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Reguler",
+    "harga": 250000,
+    "kuota": 20
+   },
+   {
+    "nama_kategori": "Balkon",
+    "harga": 150000,
+    "kuota": 10
+   }
+  ]
+ },
+ {
+  "_id": 4,
+  "id_musikal": 3,
+  "id_venue": 3,
+  "id_admin": 1,
+  "tanggal_tayang": {
+   "$date": "2026-12-27T00:00:00Z"
+  },
+  "jam_mulai": "19:00",
+  "kategori": [
+   {
+    "nama_kategori": "VIP",
+    "harga": 400000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Premium",
+    "harga": 300000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Reguler",
+    "harga": 200000,
+    "kuota": 20
+   },
+   {
+    "nama_kategori": "Balkon",
+    "harga": 100000,
+    "kuota": 10
+   }
+  ]
+ },
+ {
+  "_id": 5,
+  "id_musikal": 4,
+  "id_venue": 1,
+  "id_admin": 2,
+  "tanggal_tayang": {
+   "$date": "2027-01-03T00:00:00Z"
+  },
+  "jam_mulai": "19:00",
+  "kategori": [
+   {
+    "nama_kategori": "VIP",
+    "harga": 600000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Premium",
+    "harga": 450000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Reguler",
+    "harga": 300000,
+    "kuota": 20
+   },
+   {
+    "nama_kategori": "Balkon",
+    "harga": 175000,
+    "kuota": 10
+   }
+  ]
+ },
+ {
+  "_id": 6,
+  "id_musikal": 1,
+  "id_venue": 1,
+  "id_admin": 1,
+  "tanggal_tayang": {
+   "$date": "2026-11-15T00:00:00Z"
+  },
+  "jam_mulai": "19:00",
+  "kategori": [
+   {
+    "nama_kategori": "VIP",
+    "harga": 500000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Premium",
+    "harga": 350000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Reguler",
+    "harga": 250000,
+    "kuota": 20
+   },
+   {
+    "nama_kategori": "Balkon",
+    "harga": 150000,
+    "kuota": 10
+   }
+  ]
+ },
+ {
+  "_id": 7,
+  "id_musikal": 2,
+  "id_venue": 2,
+  "id_admin": 2,
+  "tanggal_tayang": {
+   "$date": "2026-11-22T00:00:00Z"
+  },
+  "jam_mulai": "19:30",
+  "kategori": [
+   {
+    "nama_kategori": "VIP",
+    "harga": 500000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Premium",
+    "harga": 350000,
+    "kuota": 10
+   },
+   {
+    "nama_kategori": "Reguler",
+    "harga": 250000,
+    "kuota": 20
+   },
+   {
+    "nama_kategori": "Balkon",
+    "harga": 150000,
+    "kuota": 10
+   }
+  ]
+ }
+]

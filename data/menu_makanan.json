@@ -1,0 +1,44 @@
+[
+ {
+  "_id": 1,
+  "nama_menu": "Popcorn Karamel",
+  "jenis": "Makanan",
+  "harga": 35000,
+  "stok": 96
+ },
+ {
+  "_id": 2,
+  "nama_menu": "Nachos Keju",
+  "jenis": "Makanan",
+  "harga": 40000,
+  "stok": 97
+ },
+ {
+  "_id": 3,
+  "nama_menu": "Paket Combo",
+  "jenis": "Paket",
+  "harga": 60000,
+  "stok": 99
+ },
+ {
+  "_id": 4,
+  "nama_menu": "Limun Segar",
+  "jenis": "Minuman",
+  "harga": 20000,
+  "stok": 98
+ },
+ {
+  "_id": 5,
+  "nama_menu": "Kopi Susu",
+  "jenis": "Minuman",
+  "harga": 25000,
+  "stok": 98
+ },
+ {
+  "_id": 6,
+  "nama_menu": "Air Mineral",
+  "jenis": "Minuman",
+  "harga": 10000,
+  "stok": 98
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "_id": 1,
+  "judul": "Senja di Batavia",
+  "sinopsis": "Kisah cinta terlarang antara putri saudagar pribumi dan pelaut asing di Batavia abad ke-19.",
+  "durasi_menit": 140,
+  "genre": [
+   "Drama",
+   "Romantis"
+  ],
+  "pemeran": [
+   {
+    "id_pemain": 1,
+    "nama_pemain": "Aditya Nugraha",
+    "nama_peran": "Raden Arya"
+   },
+   {
+    "id_pemain": 2,
+    "nama_pemain": "Bella Maharani",
+    "nama_peran": "Nyai Laras"
+   },
+   {
+    "id_pemain": 3,
+    "nama_pemain": "Candra Wibowo",
+    "nama_peran": "Tuan Van Dijk"
+   }
+  ]
+ },
+ {
+  "_id": 2,
+  "judul": "Putri Samudra",
+  "sinopsis": "Seorang putri laut melintasi dua dunia untuk menyelamatkan kerajaan bawah laut dari kutukan.",
+  "durasi_menit": 120,
+  "genre": [
+   "Fantasi",
+   "Keluarga"
+  ],
+  "pemeran": [
+   {
+    "id_pemain": 4,
+    "nama_pemain": "Dinda Permata",
+    "nama_peran": "Putri Samudra"
+   },
+   {
+    "id_pemain": 5,
+    "nama_pemain": "Eka Saputri",
+    "nama_peran": "Ratu Karang"
+   },
+   {
+    "id_pemain": 6,
+    "nama_pemain": "Farid Hakim",
+    "nama_peran": "Kapten Layar"
+   }
+  ]
+ },
+ {
+  "_id": 3,
+  "judul": "Jakarta Berirama",
+  "sinopsis": "Sekelompok pedagang pasar malam bermimpi tampil di panggung besar ibu kota.",
+  "durasi_menit": 110,
+  "genre": [
+   "Keluarga",
+   "Komedi"
+  ],
+  "pemeran": [
+   {
+    "id_pemain": 1,
+    "nama_pemain": "Aditya Nugraha",
+    "nama_peran": "Narator"
+   },
+   {
+    "id_pemain": 7,
+    "nama_pemain": "Gita Anindya",
+    "nama_peran": "Sari"
+   },
+   {
+    "id_pemain": 8,
+    "nama_pemain": "Hendra Gunawan",
+    "nama_peran": "Pak Lurah"
+   }
+  ]
+ },
+ {
+  "_id": 4,
+  "judul": "Bintang Terakhir",
+  "sinopsis": "Seorang aktris legendaris menghilang sebelum malam pertunjukan terakhirnya.",
+  "durasi_menit": 130,
+  "genre": [
+   "Drama",
+   "Misteri"
+  ],
+  "pemeran": [
+   {
+    "id_pemain": 2,
+    "nama_pemain": "Bella Maharani",
+    "nama_peran": "Bintang"
+   },
+   {
+    "id_pemain": 3,
+    "nama_pemain": "Candra Wibowo",
+    "nama_peran": "Detektif Raka"
+   },
+   {
+    "id_pemain": 7,
+    "nama_pemain": "Gita Anindya",
+    "nama_peran": "Bu Mira"
+   }
+  ]
+ }
+]

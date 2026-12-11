@@ -1,0 +1,62 @@
+[
+ {
+  "_id": 1,
+  "id_level": 3,
+  "nama_pelanggan": "Andi Wijaya",
+  "email": "andi@mail.com",
+  "password_hash": "scrypt:32768:8:1$0mvqfPtoPn3Numrq$d7c92b5c14702a79f202ffaf9cd785439183f6ccbb455b5e0745a983ad9e44cad27f632f0e364766ba9fdaf0c8e2b01c9b09e83f14fb4fdfe0e9383b3bf332d0",
+  "no_telepon": "081234560001",
+  "kota": "Surabaya",
+  "poin": 598
+ },
+ {
+  "_id": 2,
+  "id_level": 1,
+  "nama_pelanggan": "Dewi Lestari",
+  "email": "dewi@mail.com",
+  "password_hash": "scrypt:32768:8:1$0mvqfPtoPn3Numrq$d7c92b5c14702a79f202ffaf9cd785439183f6ccbb455b5e0745a983ad9e44cad27f632f0e364766ba9fdaf0c8e2b01c9b09e83f14fb4fdfe0e9383b3bf332d0",
+  "no_telepon": "081234560002",
+  "kota": "Malang",
+  "poin": 40
+ },
+ {
+  "_id": 3,
+  "id_level": 2,
+  "nama_pelanggan": "Budi Santoso",
+  "email": "budi@mail.com",
+  "password_hash": "scrypt:32768:8:1$0mvqfPtoPn3Numrq$d7c92b5c14702a79f202ffaf9cd785439183f6ccbb455b5e0745a983ad9e44cad27f632f0e364766ba9fdaf0c8e2b01c9b09e83f14fb4fdfe0e9383b3bf332d0",
+  "no_telepon": "081234560003",
+  "kota": "Sidoarjo",
+  "poin": 277
+ },
+ {
+  "_id": 4,
+  "id_level": 4,
+  "nama_pelanggan": "Citra Ayu",
+  "email": "citra@mail.com",
+  "password_hash": "scrypt:32768:8:1$0mvqfPtoPn3Numrq$d7c92b5c14702a79f202ffaf9cd785439183f6ccbb455b5e0745a983ad9e44cad27f632f0e364766ba9fdaf0c8e2b01c9b09e83f14fb4fdfe0e9383b3bf332d0",
+  "no_telepon": "081234560004",
+  "kota": "Gresik",
+  "poin": 737
+ },
+ {
+  "_id": 5,
+  "id_level": 1,
+  "nama_pelanggan": "Eko Prasetyo",
+  "email": "eko@mail.com",
+  "password_hash": "scrypt:32768:8:1$0mvqfPtoPn3Numrq$d7c92b5c14702a79f202ffaf9cd785439183f6ccbb455b5e0745a983ad9e44cad27f632f0e364766ba9fdaf0c8e2b01c9b09e83f14fb4fdfe0e9383b3bf332d0",
+  "no_telepon": "081234560005",
+  "kota": "Surabaya",
+  "poin": 0
+ },
+ {
+  "_id": 6,
+  "id_level": 2,
+  "nama_pelanggan": "Fitri Handayani",
+  "email": "fitri@mail.com",
+  "password_hash": "scrypt:32768:8:1$0mvqfPtoPn3Numrq$d7c92b5c14702a79f202ffaf9cd785439183f6ccbb455b5e0745a983ad9e44cad27f632f0e364766ba9fdaf0c8e2b01c9b09e83f14fb4fdfe0e9383b3bf332d0",
+  "no_telepon": "081234560006",
+  "kota": "Surabaya",
+  "poin": 191
+ }
+]

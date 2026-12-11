@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% block judul %}Tiket saya - Loket Musikal{% endblock %}
+{% block isi %}
+<div class="wadah">
+  <div class="judul-halaman"><h1>Tiket saya</h1></div>
+  <section style="padding-bottom:2rem">
+    {% if tiket %}
+    <ul class="tiket-daftar">
+      {% for k in tiket %}
+      <li class="tiket-baris">
+        <span class="ks">{{ k.kursi or '-' }}</span>
+        <span><strong><a href="{{ url_for('musikal', id_musikal=k.id_musikal) }}">{{ k.judul }}</a></strong>, {{ k.nama_kategori }}<br>
+          <span class="lembut">{{ k.tanggal_tayang|hari_penuh }}, {{ k.tanggal_tayang|tgl }} pukul {{ k.jam_mulai }}, {{ k.nama_venue }}</span><br>
+          <span class="kd">{{ k.kode_tiket }}</span></span>
+        <span style="text-align:right">
+          <span class="status {{ k.status_tiket }}">{{ k.status_tiket|capitalize }}</span>
+          {% if k.status_bayar == 'Pending' and k.status_tiket == 'aktif' %}<br><a href="{{ url_for('struk', id_transaksi=k.id_transaksi) }}">Belum dibayar</a>{% endif %}
+          {% if k.status_tiket == 'aktif' and k.tanggal_tayang >= sekarang %}
+            <form method="post" action="{{ url_for('batalkan', id_tiket=k._id) }}" onsubmit="return confirm('Batalkan tiket {{ k.kode_tiket }}? Kursi akan dilepas.')" style="margin-top:.4rem">
+              <input type="hidden" name="_csrf" value="{{ csrf_token() }}"><button class="tautan-tombol lembut">Batalkan</button></form>
+          {% endif %}
+        </span>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}<p class="kosong-info">Kamu belum punya tiket. <a href="{{ url_for('index') }}">Lihat jadwal pertunjukan</a>.</p>{% endif %}
+  </section>
+  <section style="padding-bottom:4rem">
+    <h2 style="margin-bottom:.8rem">Riwayat pesanan</h2>
+    {% if transaksi %}
+    <table class="tabel">
+      <thead><tr><th>Pesanan</th><th>Tanggal</th><th>Pembayaran</th><th class="angka">Total</th></tr></thead>
+      <tbody>{% for t in transaksi %}
+        <tr><td><a href="{{ url_for('struk', id_transaksi=t._id) }}">#{{ t._id }}</a></td><td>{{ t.tanggal_transaksi|tgl }}</td>
+            <td><span class="status {{ t.pembayaran.status_bayar|lower }}">{{ t.pembayaran.status_bayar }}</span></td><td class="angka">{{ t.total_bayar|rupiah }}</td></tr>
+      {% endfor %}</tbody>
+    </table>
+    {% else %}<p class="lembut">Belum ada pesanan.</p>{% endif %}
+  </section>
+</div>
+{% endblock %}

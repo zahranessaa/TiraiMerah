@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% from '_makro.html' import stub %}
+{% block judul %}{{ m.judul }} - Loket Musikal{% endblock %}
+{% block isi %}
+<div class="wadah">
+  <div class="judul-halaman">
+    <h1>{{ m.judul }}</h1>
+    <p class="lembut" style="margin-top:.6rem;font-size:1.1rem">{{ m.genre|join(', ') }}. Durasi {{ m.durasi_menit }} menit.
+      {% if m.rating %}<span class="bintang">&#9733; {{ m.rating|desimal }}</span> dari {{ m.ulasan|length }} ulasan.{% endif %}</p>
+  </div>
+  <div class="dua-kolom" style="padding-bottom:3rem">
+    <div>
+      <p style="font-size:1.1rem;max-width:42rem">{{ m.sinopsis }}</p>
+      <h2 style="margin:2rem 0 1rem">Jadwal</h2>
+      {% if jadwal %}<ul class="baris-jadwal">{% for j in jadwal %}{{ stub(j, sekarang) }}{% endfor %}</ul>{% else %}<p class="kosong-info">Belum ada jadwal.</p>{% endif %}
+    </div>
+    <div>
+      <h2 style="margin-bottom:1rem">Pemain</h2>
+      <dl class="pemeran">
+        {% for p in m.pemeran %}<dt>{{ p.nama_peran }}</dt><dd>{{ p.nama_pemain }}</dd>{% endfor %}
+      </dl>
+    </div>
+  </div>
+  <section style="padding-bottom:4rem">
+    <h2 style="margin-bottom:1rem">Ulasan penonton</h2>
+    {% if m.ulasan %}
+      <ul class="ulasan-daftar">
+        {% for u in m.ulasan %}<li><span class="siapa">{{ u.nama }}</span> <span class="bintang">&#9733; {{ u.rating }}/5</span><br>{{ u.komentar or 'Tidak ada komentar.' }}<br><span class="lembut" style="font-size:.88rem">{{ u.tanggal_ulasan|tgl }}</span></li>{% endfor %}
+      </ul>
+    {% else %}<p class="kosong-info">Belum ada ulasan. Ulasan dapat ditulis setelah kamu menonton.</p>{% endif %}
+    {% if boleh_ulas %}
+      <form method="post" action="{{ url_for('ulasan', id_musikal=m._id) }}" class="panel" style="margin-top:1.5rem;max-width:32rem">
+        <h3 style="margin-bottom:1rem">Tulis ulasanmu</h3>
+        <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+        <label class="isian">Rating
+          <select name="rating">{% for n in (5,4,3,2,1) %}<option value="{{ n }}">{{ n }} dari 5</option>{% endfor %}</select></label>
+        <label class="isian">Komentar<textarea name="komentar" maxlength="500"></textarea></label>
+        <button class="tombol">Kirim ulasan</button>
+      </form>
+    {% endif %}
+  </section>
+</div>
+{% endblock %}

@@ -1,0 +1,270 @@
+[
+ {
+  "_id": 1,
+  "id_pelanggan": 1,
+  "tanggal_transaksi": {
+   "$date": "2026-12-01T10:15:00Z"
+  },
+  "subtotal": 1320000,
+  "potongan_diskon": 132000,
+  "total_bayar": 1188000,
+  "makanan": [
+   {
+    "id_menu": 1,
+    "nama_menu": "Popcorn Karamel",
+    "jumlah": 2,
+    "harga_satuan": 35000,
+    "subtotal": 70000
+   }
+  ],
+  "pembayaran": {
+   "metode_bayar": "Transfer Bank",
+   "status_bayar": "Berhasil",
+   "tanggal_bayar": {
+    "$date": "2026-12-01T10:20:00Z"
+   }
+  }
+ },
+ {
+  "_id": 2,
+  "id_pelanggan": 2,
+  "tanggal_transaksi": {
+   "$date": "2026-12-02T14:30:00Z"
+  },
+  "subtotal": 150000,
+  "potongan_diskon": 0,
+  "total_bayar": 150000,
+  "makanan": [],
+  "pembayaran": {
+   "metode_bayar": "QRIS",
+   "status_bayar": "Berhasil",
+   "tanggal_bayar": {
+    "$date": "2026-12-02T14:35:00Z"
+   }
+  }
+ },
+ {
+  "_id": 3,
+  "id_pelanggan": 1,
+  "tanggal_transaksi": {
+   "$date": "2026-12-03T19:45:00Z"
+  },
+  "subtotal": 1300000,
+  "potongan_diskon": 130000,
+  "total_bayar": 1170000,
+  "makanan": [
+   {
+    "id_menu": 3,
+    "nama_menu": "Paket Combo",
+    "jumlah": 1,
+    "harga_satuan": 60000,
+    "subtotal": 60000
+   },
+   {
+    "id_menu": 4,
+    "nama_menu": "Limun Segar",
+    "jumlah": 2,
+    "harga_satuan": 20000,
+    "subtotal": 40000
+   }
+  ],
+  "pembayaran": {
+   "metode_bayar": "QRIS",
+   "status_bayar": "Berhasil",
+   "tanggal_bayar": {
+    "$date": "2026-12-03T19:50:00Z"
+   }
+  }
+ },
+ {
+  "_id": 4,
+  "id_pelanggan": 3,
+  "tanggal_transaksi": {
+   "$date": "2026-12-04T09:20:00Z"
+  },
+  "subtotal": 870000,
+  "potongan_diskon": 43500,
+  "total_bayar": 826500,
+  "makanan": [
+   {
+    "id_menu": 2,
+    "nama_menu": "Nachos Keju",
+    "jumlah": 3,
+    "harga_satuan": 40000,
+    "subtotal": 120000
+   }
+  ],
+  "pembayaran": {
+   "metode_bayar": "QRIS",
+   "status_bayar": "Berhasil",
+   "tanggal_bayar": {
+    "$date": "2026-12-04T09:25:00Z"
+   }
+  }
+ },
+ {
+  "_id": 5,
+  "id_pelanggan": 4,
+  "tanggal_transaksi": {
+   "$date": "2026-12-05T16:10:00Z"
+  },
+  "subtotal": 920000,
+  "potongan_diskon": 138000,
+  "total_bayar": 782000,
+  "makanan": [
+   {
+    "id_menu": 1,
+    "nama_menu": "Popcorn Karamel",
+    "jumlah": 2,
+    "harga_satuan": 35000,
+    "subtotal": 70000
+   },
+   {
+    "id_menu": 5,
+    "nama_menu": "Kopi Susu",
+    "jumlah": 2,
+    "harga_satuan": 25000,
+    "subtotal": 50000
+   }
+  ],
+  "pembayaran": {
+   "metode_bayar": "Transfer Bank",
+   "status_bayar": "Berhasil",
+   "tanggal_bayar": {
+    "$date": "2026-12-05T16:15:00Z"
+   }
+  }
+ },
+ {
+  "_id": 6,
+  "id_pelanggan": 5,
+  "tanggal_transaksi": {
+   "$date": "2026-12-06T11:05:00Z"
+  },
+  "subtotal": 350000,
+  "potongan_diskon": 0,
+  "total_bayar": 350000,
+  "makanan": [],
+  "pembayaran": {
+   "metode_bayar": "QRIS",
+   "status_bayar": "Pending",
+   "tanggal_bayar": null
+  }
+ },
+ {
+  "_id": 7,
+  "id_pelanggan": 6,
+  "tanggal_transaksi": {
+   "$date": "2026-12-06T20:30:00Z"
+  },
+  "subtotal": 720000,
+  "potongan_diskon": 36000,
+  "total_bayar": 684000,
+  "makanan": [
+   {
+    "id_menu": 6,
+    "nama_menu": "Air Mineral",
+    "jumlah": 2,
+    "harga_satuan": 10000,
+    "subtotal": 20000
+   }
+  ],
+  "pembayaran": {
+   "metode_bayar": "Transfer Bank",
+   "status_bayar": "Berhasil",
+   "tanggal_bayar": {
+    "$date": "2026-12-06T20:35:00Z"
+   }
+  }
+ },
+ {
+  "_id": 8,
+  "id_pelanggan": 2,
+  "tanggal_transaksi": {
+   "$date": "2026-12-07T13:00:00Z"
+  },
+  "subtotal": 250000,
+  "potongan_diskon": 0,
+  "total_bayar": 250000,
+  "makanan": [],
+  "pembayaran": {
+   "metode_bayar": "QRIS",
+   "status_bayar": "Berhasil",
+   "tanggal_bayar": {
+    "$date": "2026-12-07T13:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": 9,
+  "id_pelanggan": 3,
+  "tanggal_transaksi": {
+   "$date": "2026-11-05T10:00:00Z"
+  },
+  "subtotal": 1000000,
+  "potongan_diskon": 50000,
+  "total_bayar": 950000,
+  "makanan": [],
+  "pembayaran": {
+   "metode_bayar": "Transfer Bank",
+   "status_bayar": "Berhasil",
+   "tanggal_bayar": {
+    "$date": "2026-11-05T10:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": 10,
+  "id_pelanggan": 4,
+  "tanggal_transaksi": {
+   "$date": "2026-11-06T15:30:00Z"
+  },
+  "subtotal": 700000,
+  "potongan_diskon": 105000,
+  "total_bayar": 595000,
+  "makanan": [],
+  "pembayaran": {
+   "metode_bayar": "QRIS",
+   "status_bayar": "Berhasil",
+   "tanggal_bayar": {
+    "$date": "2026-11-06T15:35:00Z"
+   }
+  }
+ },
+ {
+  "_id": 11,
+  "id_pelanggan": 1,
+  "tanggal_transaksi": {
+   "$date": "2026-11-10T12:00:00Z"
+  },
+  "subtotal": 700000,
+  "potongan_diskon": 70000,
+  "total_bayar": 630000,
+  "makanan": [],
+  "pembayaran": {
+   "metode_bayar": "QRIS",
+   "status_bayar": "Berhasil",
+   "tanggal_bayar": {
+    "$date": "2026-11-10T12:05:00Z"
+   }
+  }
+ },
+ {
+  "_id": 12,
+  "id_pelanggan": 6,
+  "tanggal_transaksi": {
+   "$date": "2026-11-12T18:20:00Z"
+  },
+  "subtotal": 250000,
+  "potongan_diskon": 12500,
+  "total_bayar": 237500,
+  "makanan": [],
+  "pembayaran": {
+   "metode_bayar": "Transfer Bank",
+   "status_bayar": "Berhasil",
+   "tanggal_bayar": {
+    "$date": "2026-11-12T18:25:00Z"
+   }
+  }
+ }
+]
